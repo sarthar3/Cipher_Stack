@@ -1,0 +1,9 @@
+# Node.js version requirement
+node>=18.0.0
+
+# Package manager (Bun is used in this project)
+bun>=1.0.0
+
+# Alternative: npm or yarn can also be used
+# npm>=9.0.0
+# yarn>=1.22.0

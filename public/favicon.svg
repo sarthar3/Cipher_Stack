@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c084fc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#1e1b4b" opacity="0.95"/>
+  
+  <!-- Bottom hexagon layer (largest) -->
+  <path d="M 256 380 L 340 330 L 340 230 L 256 180 L 172 230 L 172 330 Z" 
+        fill="url(#grad3)" opacity="0.8"/>
+  
+  <!-- Middle hexagon layer -->
+  <path d="M 256 340 L 320 305 L 320 235 L 256 200 L 192 235 L 192 305 Z" 
+        fill="url(#grad2)" opacity="0.9"/>
+  
+  <!-- Top hexagon layer (smallest) -->
+  <path d="M 256 300 L 300 275 L 300 225 L 256 200 L 212 225 L 212 275 Z" 
+        fill="url(#grad1)"/>
+  
+  <!-- Cipher lock symbol in center -->
+  <g transform="translate(256, 250)">
+    <!-- Lock body -->
+    <rect x="-20" y="0" width="40" height="35" rx="4" fill="#fbbf24" opacity="0.95"/>
+    
+    <!-- Lock shackle -->
+    <path d="M -15 0 L -15 -15 Q -15 -25 0 -25 Q 15 -25 15 -15 L 15 0" 
+          fill="none" stroke="#fbbf24" stroke-width="6" opacity="0.95"/>
+    
+    <!-- Keyhole -->
+    <circle cx="0" cy="12" r="5" fill="#1e1b4b"/>
+    <rect x="-2" y="12" width="4" height="12" fill="#1e1b4b"/>
+  </g>
+  
+  <!-- Binary code pattern (representing cipher) -->
+  <g opacity="0.15" fill="#ffffff">
+    <text x="140" y="140" font-family="monospace" font-size="12">101</text>
+    <text x="340" y="160" font-family="monospace" font-size="12">110</text>
+    <text x="120" y="380" font-family="monospace" font-size="12">011</text>
+    <text x="360" y="360" font-family="monospace" font-size="12">100</text>
+  </g>
+</svg>
+
+<!-- Made with Bob -->
